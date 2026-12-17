@@ -2,6 +2,12 @@
 
 An interactive 3D flower made from the words **“I love you”** in 40 languages. The rose blooms from a bud into a flower, with multilingual phrases drifting around it.
 
+## 🌐 View the experience
+
+**[✨ Open the interactive flower experience](https://htmlpreview.github.io/?https://github.com/zerofrostmahi/language-of-love/blob/main/index.html)**
+
+If the preview service is unavailable, [open the source code](https://github.com/zerofrostmahi/language-of-love/blob/main/index.html).
+
 ## Features
 - Animated 3D rose built with Three.js
 - Petals formed from love phrases in many languages
